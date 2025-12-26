@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Smart Dictionary</title>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+  <main>
+    <h1>📘 Smart Dictionary</h1>
+
+    <!-- Search Form -->
+    <form id="searchForm" aria-label="Dictionary search form">
+      <input
+        type="text"
+        id="searchInput"
+        placeholder="Search a word..."
+        aria-label="Enter a word"
+        required
+      />
+      <button type="submit" aria-label="Search word">Search</button>
+    </form>
+
+    <!-- Results Section -->
+    <section id="results" aria-live="polite">
+      <div class="word-header">
+        <h2 id="word"></h2>
+      </div>
+
+      <p class="phonetic" id="phonetic"></p>
+      <audio id="audio" controls hidden></audio>
+
+      <div class="definition" id="definition"></div>
+      <div class="synonyms" id="synonyms"></div>
+    </section>
+
+    <p class="error" id="error"></p>
+
+    <footer>
+      Powered by Free Dictionary API
+    </footer>
+  </main>
+
+  <!-- JavaScript -->
+  <script src="index.js"></script>
+</body>
+</html>
